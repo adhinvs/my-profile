@@ -1,0 +1,24 @@
+.wordmark span{background:#0444ff!important;color:#fff!important}
+#save.button{background:#fff;color:var(--blue);border-color:var(--blue);box-shadow:none}
+#exchange-open.button{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 24px #0444ff24}
+#save.button img{filter:none}
+#exchange-open.button img{filter:brightness(0) invert(1)}
+#contacts{flex-wrap:wrap}
+#exchange-open[aria-disabled=true]{opacity:.65;cursor:default}
+#support .list-card>a{display:grid;grid-template-columns:52px minmax(0,1fr) 18px;gap:16px;align-items:center}
+#support .list-card>a>span:first-child img{width:40px;height:40px;display:block;margin:auto}
+#support .list-card>a>div{min-width:0;text-align:left}
+#support .list-card b{display:block;font-size:16px;line-height:1.4}
+#support .list-card small{display:block;margin-top:5px;line-height:1.5}
+.list-card>a>span:first-child{font-size:40px;flex:0 0 52px;width:52px;text-align:center;line-height:1.2}
+.profile-website img{width:23px;height:23px;object-fit:contain;margin-right:8px}
+.profile-links .profile-linkedin .linkedin-mark{width:23px;height:23px;min-width:23px;max-width:23px;flex:0 0 23px;aspect-ratio:1;line-height:1;padding:0;display:grid;place-items:center;font-size:16px;border-radius:4px}
+.feature-card .card-icon{flex:0 0 112px;width:112px;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.feature-card>div{min-width:0}.feature-card .card-link{white-space:normal;max-width:100%}
+.feature-card .card-icon{flex-basis:128px;width:128px;font-size:64px}
+.feature-card .card-icon img{width:112px;height:112px;object-fit:contain}
+.personal-site-card .card-icon img{width:78px;height:78px}
+@media(max-width:699px){.feature-card .card-icon{flex-basis:96px;width:96px}.feature-card .card-icon img{width:84px;height:84px}}
+@media(max-width:699px){.personal-site-card .card-icon img{width:68px;height:68px}}
+@media(max-width:380px){.feature-card .card-icon{flex-basis:88px;width:88px}.feature-card .card-icon img{width:76px;height:76px}}
+@media(max-width:380px){.personal-site-card .card-icon img{width:60px;height:60px}}
